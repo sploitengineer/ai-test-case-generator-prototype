@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+    <h2>Dashboard: Test Case Generation History</h2>
+    <p>This dashboard shows a count of generated test cases grouped by each unique user story.</p>
+
+    <style>
+        .dashboard-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        .dashboard-table th, .dashboard-table td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        .dashboard-table th { background-color: #f2f2f2; }
+        .dashboard-table tr:nth-child(even) { background-color: #f9f9f9; }
+    </style>
+
+    <table class="dashboard-table">
+        <thead>
+            <tr>
+                <th>User Story</th>
+                <th>Generated Test Cases Count</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for story in stories %}
+            <tr>
+                <td>{{ story.user_story }}</td>
+                <td>{{ story.test_case_runs }}</td>
+            </tr>
+            {% else %}
+            <tr>
+                <td colspan="2">No test cases have been generated yet.</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

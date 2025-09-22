@@ -1,0 +1,81 @@
+IEC 62304 is an internationally harmonized standard for medical device software life cycle processes. It applies to standalone medical device software (SaMD), software incorporated into a medical device, and software used in the manufacturing of a medical device. The primary goal is to ensure safe and effective software through a well-defined life cycle with risk management at every stage.
+
+IEC 62304 standard requirements can be summarized as follows:
+
+Software Safety Classification:
+
+Class A: No injury or damage is possible.
+
+Class B: Non-serious injury is possible.
+
+Class C: Serious injury or death is possible.
+
+General Requirements:
+
+Define and document the software safety class.
+
+Establish a robust quality management system.
+
+Assign responsibilities for development activities.
+
+Document a software risk management process.
+
+Software Development Process:
+
+Develop and maintain a software development plan.
+
+Specify detailed software requirements (functional, capability, security, interfaces).
+
+Create software architecture and document it.
+
+Define and document use of third-party components (SOUPs).
+
+Subdivide software into units and provide detailed designs.
+
+Verify each unit’s implementation and acceptance criteria.
+
+Integrate software units, test, and verify integration results.
+
+System testing with documented procedures and results.
+
+Traceability—prove implementation and verification of all requirements and mitigations.
+
+Software Maintenance Process:
+
+Establish procedures for monitoring, updating, and resolving issues.
+
+Reassess risks following updates.
+
+Confirm effectiveness of risk controls after modifications.
+
+Risk Management:
+
+Conduct hazard analysis and risk assessment for the software.
+
+Implement design and control measures to mitigate risks.
+
+Continually reassess risks, especially after changes.
+
+Configuration Management:
+
+Define configuration items and baselines.
+
+Use version control and document changes.
+
+Record and audit all changes and revisions.
+
+Problem Resolution:
+
+Track and resolve defects, bugs, and safety issues.
+
+Document root causes and corrective actions.
+
+Communicate known issues.
+
+Verification and Validation:
+
+Verify that development follows planned methods, requirements, and design.
+
+Validate that software meets intended use and safety goals.
+
+Documentation and traceability are critical for showing compliance with all the above requirements, especially as safety class increases. Each requirement becomes more detailed and rigorous for Software Classes B and C.

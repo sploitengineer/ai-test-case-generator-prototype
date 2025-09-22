@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+    <h2>Create New Test Cases</h2>
+    <p>Provide a user story and optional acceptance criteria to generate compliant test cases.</p>
+    
+    <form action="/" method="post">
+        <div style="margin-bottom: 1rem;">
+            <label for="user_story">User Story (Required):</label><br>
+            <textarea name="user_story" id="user_story" rows="4" style="width: 95%; padding: 10px;" required>{{ last_user_story }}</textarea>
+        </div>
+
+        <div style="margin-bottom: 1.5rem;">
+            <label for="acceptance_criteria">Acceptance Criteria (Optional):</label><br>
+            <textarea name="acceptance_criteria" id="acceptance_criteria" rows="4" style="width: 95%; padding: 10px;">{{ last_acceptance_criteria }}</textarea>
+        </div>
+        
+        <input type="submit" value="Generate Test Cases">
+    </form>
+    
+    {% if generated_text %}
+        <hr style="margin: 2rem 0;">
+        <h3>Generated Test Cases:</h3>
+        <div class="results">
+            {{ generated_text|safe }}
+        </div>
+    {% endif %}
+{% endblock %}

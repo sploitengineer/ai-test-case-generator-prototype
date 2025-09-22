@@ -1,0 +1,7 @@
+Flask
+google-cloud-aiplatform
+gunicorn
+google-cloud-bigquery
+markdown
+beautifulsoup4
+jira
